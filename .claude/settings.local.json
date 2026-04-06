@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git push:*)",
+      "Bash(git -C /Users/rodgayacao/Developer/freelancing-system remote -v)",
+      "Bash(git -C /Users/rodgayacao/Developer/freelancing-system status)",
+      "Bash(git -C /Users/rodgayacao/Developer/freelancing-system log --oneline -5)",
+      "Bash(git:*)"
+    ]
+  }
+}

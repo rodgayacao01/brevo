@@ -1,0 +1,21 @@
+{
+  "name": "freelancing-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Daily Airtable-driven email sender using Brevo SMTP API",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "send:daily": "node src/jobs/run-daily-send.js",
+    "schedule:daily": "node src/jobs/scheduler.js",
+    "serve:webhook": "node src/server/webhook.js",
+    "airtable:list": "node src/cli/manage-airtable.js list",
+    "airtable:delete-all": "node src/cli/manage-airtable.js delete-all",
+    "airtable:replace-sample": "node src/cli/manage-airtable.js replace-sample",
+    "airtable:upsert-sample": "node src/cli/manage-airtable.js upsert-sample",
+    "airtable:schema:plan": "node src/cli/setup-airtable.js plan",
+    "airtable:schema:inspect": "node src/cli/setup-airtable.js inspect",
+    "airtable:schema:ensure": "node src/cli/setup-airtable.js ensure"
+  }
+}
